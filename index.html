@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Frontend Engineer</title>
+    <meta name="description" content="駆け出しフロントエンドエンジニアのポートフォリオサイトです。">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for dummy icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Portfolio.</div>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Hello, World! I am</span>
+                    <h1 class="text-gradient">Frontend Developer</h1>
+                    <p>
+                        魅力的で使いやすいWebフロントエンドを構築することに情熱を注いでいます。<br>
+                        モダンな技術を用いて、ユーザーの心を動かすデジタル体験を創り出します。
+                    </p>
+                    <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+                        <a href="#projects" class="btn btn-primary">作品を見る</a>
+                        <a href="#contact" class="btn btn-outline">連絡する</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            はじめまして。私はWebフロントエンド開発の学習に日々取り組んでいるエンジニア志望です。美しいUIデザインと滑らかなインタラクションを実現することに強い興味を持っています。
+                        </p>
+                        <p>
+                            現在はHTML/CSSを用いたレスポンシブなマークアップと、JavaScriptによる動的なUI実装を中心にスキルを磨いています。今後はモダンなフレームワークの習得や、アクセシビリティを考慮した開発にも挑戦していきたいと考えています。
+                        </p>
+                    </div>
+                    <div class="about-visual">
+                        <div style="width: 100%; height: 300px; background: linear-gradient(45deg, var(--surface-color), var(--bg-color)); border-radius: 20px; border: 1px solid rgba(102, 252, 241, 0.2); display: flex; align-items: center; justify-content: center; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                            <i class="fa-solid fa-code" style="font-size: 5rem; color: var(--accent-color); opacity: 0.5;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <div class="container">
+                <h2>Tech Stack</h2>
+                <div class="skills-container">
+                    <div class="skill-tag">HTML5</div>
+                    <div class="skill-tag">CSS3</div>
+                    <div class="skill-tag">JavaScript</div>
+                    <div class="skill-tag">Sass / SCSS</div>
+                    <div class="skill-tag">React (Learning)</div>
+                    <div class="skill-tag">Git / GitHub</div>
+                    <div class="skill-tag">Figma</div>
+                    <div class="skill-tag">Responsive Design</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-image-wrapper">
+                            <div class="placeholder-img">
+                                <i class="fa-solid fa-image" style="margin-right: 10px;"></i> Project Alpha
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Corporate Website</h3>
+                            <p>架空のIT企業のコーポレートサイト。CSS Gridを用いて複雑なレイアウトを実現し、スマートフォンでも見やすいレスポンシブデザインに仕上げました。</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="javascript:void(0)"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="javascript:void(0)"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-image-wrapper">
+                            <div class="placeholder-img">
+                                <i class="fa-solid fa-cart-shopping" style="margin-right: 10px;"></i> E-Commerce UI
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce UI</h3>
+                            <p>ECサイトの商品一覧・詳細ページのUIモックアップ。商品画像のホバーエフェクトやカート追加など、マイクロインタラクションにこだわって制作しました。</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="javascript:void(0)"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="javascript:void(0)"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-image-wrapper">
+                            <div class="placeholder-img">
+                                <i class="fa-solid fa-list-check" style="margin-right: 10px;"></i> Task App UI
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Management App</h3>
+                            <p>タスク管理アプリのダッシュボード画面のUI。ダークモードを基調とし、情報を整理して見やすく配置しました。CSS変数で保守性を高めています。</p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="javascript:void(0)"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <a href="javascript:void(0)"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>
+                    現在、新しいチャレンジの機会を探しています。<br>
+                    私のスキルや作品に興味を持っていただけましたら、お気軽にご連絡ください。
+                </p>
+                <a href="mailto:hello@example.com" class="btn btn-primary" style="font-size: 1.2rem; padding: 1rem 3rem;">
+                    <i class="fa-solid fa-envelope" style="margin-right: 10px;"></i> hello@example.com
+                </a>
+                
+                <div class="social-links">
+                    <a href="javascript:void(0)" class="social-icon" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="social-icon" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="social-icon" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
